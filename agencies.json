@@ -1,0 +1,23 @@
+[
+  {
+    "platform": "public_surplus",
+    "state": "OR",
+    "city": "",
+    "name": "Oregon Motor Pool",
+    "url": "https://www.publicsurplus.com/sms/all%2Cor/browse/cataucs?catid=4"
+  },
+  {
+    "platform": "public_surplus",
+    "state": "WA",
+    "city": "",
+    "name": "Washington Motor Pool",
+    "url": "https://www.publicsurplus.com/sms/all%2Cwa/browse/cataucs?catid=4"
+  },
+  {
+    "platform": "public_surplus",
+    "state": "CA",
+    "city": "",
+    "name": "California Motor Pool",
+    "url": "https://www.publicsurplus.com/sms/all%2Cca/browse/cataucs?catid=4"
+  }
+]
